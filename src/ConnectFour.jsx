@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import Square from './Square.jsx';
+import Square from './Square';
 
 function ConnectFour() {
     const ROWS = 6;

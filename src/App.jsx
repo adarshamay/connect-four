@@ -1,10 +1,13 @@
-import "./App.css";
-import Board from "./Board";
+import React from 'react';
+import './App.css';
+import ConnectFour from './ConnectFour';
 
-export default function App() {
-  return (
-    <div className="app-shell">
-      <Board />
-    </div>
-  );
+function App() {
+    return (
+        <div className="App">
+            <ConnectFour />
+        </div>
+    );
 }
+
+export default App;
